@@ -1,67 +1,117 @@
-# Hi there, I'm Jivesh 👋
+<!-- Header Wave Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jivesh%20Dinesh%20Bhoir&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Java%20Developer%20%7C%20Web%20Designer%20%7C%20Freelancer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=25&color=FF5733&center=true&vCenter=true&width=600&lines=Hi+I'm+Jivesh+Bhoir;Front+End+Web+Developer;Java+%7C+Spring+Boot+%7C+Java+Developer;Software+Developer)](https://git.io/typing-svg)
+<!-- Dynamic Typing SVG -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Jivesh+Bhoir+%F0%9F%91%8B;Java+%7C+Spring+Boot+%7C+Full-Stack+Developer;Building+Web+Apps+%26+Standalone+Software;Founder+%40+JB+Web+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
----
+<!-- Profile Views & Status Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jiveshbhoir2102&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Open%20To-Work%20%26%20Freelance-22c55e?style=for-the-badge&logo=target&logoColor=white" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Location-Navi%20Mumbai%2C%20India-f97316?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
+
+<br/>
 
 ## 🚀 About Me
 
-🌐 Passionate about building **affordable, professional websites** for students and small businesses  
-💻 Skilled in **Java, Spring Boot, and Web Development**  
-🎨 Creative designer for **logos, pamphlets, Instagram assets, and ad layouts**  
-📊 Business strategist focused on **clear pricing models and Indian marketplaces**
+<table>
+  <tr>
+    <td>
+      <ul>
+        <li>💻 <b>Full-Stack Developer:</b> Building robust backend & web applications using <b>Java, Spring Boot, Thymeleaf, React & SQL</b>.</li>
+        <li>🌐 <b>JB Web Solutions:</b> Passionate about creating <b>affordable, professional websites & desktop software</b> for schools, students, and small businesses.</li>
+        <li>🎨 <b>Creative Designer:</b> Designing eye-catching <b>logos, pamphlets, social media creatives, and UI/UX layouts</b> in Figma & Canva.</li>
+        <li>⚡ <b>Currently Working On:</b> Standalone Spring Boot desktop applications & scalable cloud deployments.</li>
+        <li>📫 <b>Reach Me At:</b> <a href="mailto:jiveshbhoir212@gmail.com">jiveshbhoir212@gmail.com</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" alt="Canva" width="50" height="50"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,bootstrap,react,mysql,git,github,figma,vscode,eclipse&perline=7" alt="Tech Stack Icons" />
 </p>
 
----
+<br/>
 
-## 📊 GitHub Stats
+## 🌟 Featured Projects
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏫 Sane Guruji Vidya Niketan</h3>
+      <p align="center">
+        A complete <b>School Management System</b> built with Spring Boot, Thymeleaf, and H2/MySQL—engineered to run both on the cloud and as a standalone offline desktop app.
+      </p>
+      <p align="center">
+        <a href="https://github.com/jiveshbhoir2102/Sane_Guruji_Vidya_Niketan_School">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏨 Hotel Kohinoor Web App</h3>
+      <p align="center">
+        A modern, responsive <b>Hospitality & Booking Web Application</b> developed using Spring Boot & Docker, deployed live for seamless customer experience.
+      </p>
+      <p align="center">
+        <a href="https://hotel-kohinoor.onrender.com/">
+          <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=render&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 📊 GitHub Analytics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jiveshbhoir2102&show_icons=true&theme=dark" alt="GitHub Stats"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jiveshbhoir2102&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiveshbhoir2102&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jiveshbhoir2102&theme=dark" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jiveshbhoir2102&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<!-- Contribution Snake / Activity Graph -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiveshbhoir2102&layout=compact&theme=dark" alt="Top Languages"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jiveshbhoir2102&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
----
+<br/>
 
-## 🌐 Connect with Me
+## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://instagram.com/j_i_v_a_21" target="_blank" style="margin:0 10px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="40" height="40"/>
+  <a href="https://jivesh-portfolio-21.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
-
-  <a href="mailto:jiveshbhoir212@gmail.com" target="_blank" style="margin:0 10px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Email" width="40" height="40"/>
+  <a href="https://www.linkedin.com/in/jivesh-dinesh-bhoir-693362313/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
-  <a href="https://www.linkedin.com/in/jivesh-dinesh-bhoir-693362313/" target="_blank" style="margin:0 10px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="40" height="40"/>
+  <a href="mailto:jiveshbhoir212@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-
-  <!-- Original Netlify color logo -->
-  <a href="https://jivesh-portfolio-21.netlify.app/" target="_blank" style="margin:0 10px;">
-    <img src="https://logo.svgcdn.com/logos/netlify-icon.png" alt="Netlify Logo" width="40" height="40"/>
+  <a href="https://instagram.com/j_i_v_a_21" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
-he toda stylush ani fancy karun de
+
+<!-- Footer Wave Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" />
+</p>

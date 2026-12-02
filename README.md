@@ -55,8 +55,11 @@
         A complete <b>School Management System</b> built with Spring Boot, Thymeleaf, and H2/MySQL—engineered to run both on the cloud and as a standalone offline desktop app.
       </p>
       <p align="center">
-        <a href="https://github.com/jiveshbhoir2102/Sane_Guruji_Vidya_Niketan_School">
-          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+        <a href="https://sane-guruji-vidya-niketan-school.onrender.com/admin/login" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" />
+        </a>
+        <a href="https://github.com/jiveshbhoir2102/Sane_Guruji_Vidya_Niketan_School" target="_blank">
+          <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
         </a>
       </p>
     </td>
@@ -66,8 +69,8 @@
         A modern, responsive <b>Hospitality & Booking Web Application</b> developed using Spring Boot & Docker, deployed live for seamless customer experience.
       </p>
       <p align="center">
-        <a href="https://hotel-kohinoor.onrender.com/">
-          <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=render&logoColor=white" />
+        <a href="https://hotel-kohinoor.onrender.com/" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" />
         </a>
       </p>
     </td>

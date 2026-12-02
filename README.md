@@ -100,7 +100,7 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://jivesh-portfolio-21.netlify.app/" target="_blank">
+  <a href="https://jivesh-bhoir-portfolio.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/jivesh-dinesh-bhoir-693362313/" target="_blank">
